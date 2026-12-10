@@ -1,7 +1,8 @@
 # Bramble releases
 
-Release binaries and the in-app update feed for **Bramble**, the Git client of
-the Purple suite. The source code lives in a private repository.
+**Bramble** is the Git client of the Purple suite. There is no current public
+build; the first one follows with 0.1.0. The source code lives in a private
+repository.
 
 - **Pre-release, unsigned.** Windows SmartScreen and macOS Gatekeeper will warn.
 - Every release lists `SHA256SUMS`; `integrity-<platform>-<arch>.json` is read
